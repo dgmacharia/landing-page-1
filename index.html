@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Complex Landing Page</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Include header -->
+  <div id="header-placeholder"></div>
+
+  <section class="hero container">
+    <div class="hero-text">
+      <h1>Elevate Your Business with Our Innovative Solution</h1>
+      <p>Transform your workflow, boost productivity, and unlock new growth opportunities with our cutting-edge platform.</p>
+      <button class="btn-primary">Try It Free</button>
+    </div>
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=600&q=80" alt="Innovative solution illustration" />
+    </div>
+  </section>
+
+  <section id="features" class="features">
+    <h2>Powerful Features</h2>
+    <div class="feature-grid">
+      <div class="feature-item">
+        <div class="feature-icon">⚡</div>
+        <div class="feature-title">Fast Performance</div>
+        <div class="feature-desc">Experience lightning-fast speeds that keep your business moving forward without delays.</div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🔒</div>
+        <div class="feature-title">Top Security</div>
+        <div class="feature-desc">Your data is protected with the highest security standards and encryption protocols.</div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">☁️</div>
+        <div class="feature-title">Cloud Integration</div>
+        <div class="feature-desc">Seamlessly connect with cloud services to increase flexibility and scalability.</div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">📱</div>
+        <div class="feature-title">Mobile Friendly</div>
+        <div class="feature-desc">Access your tools anywhere, anytime with a responsive design for all devices.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about container">
+    <div class="about-image">
+      <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80" alt="Team working together" />
+    </div>
+    <div class="about-text">
+      <h2>About Our Company</h2>
+      <p>We are committed to delivering exceptional digital experiences through innovative technology and dedicated support.</p>
+      <p>Our team of experts works tirelessly to ensure that your business stays ahead in a rapidly evolving digital landscape.</p>
+    </div>
+  </section>
+
+  <section id="cta" class="cta container center-card">
+    <h2>Ready to Transform Your Business?</h2>
+    <p>Join thousands of satisfied customers who are already leveraging our platform to grow faster.</p>
+    <button class="cta-button">Get Started Now</button>
+  </section>
+
+  <!-- Include footer -->
+  <div id="footer-placeholder"></div>
+
+  <script>
+    // Load header.html and footer.html via fetch and insert into placeholders
+    document.addEventListener('DOMContentLoaded', () => {
+      fetch('header.html')
+        .then(response => response.text())
+        .then(data => {
+          document.getElementById('header-placeholder').innerHTML = data;
+        });
+      fetch('footer.html')
+        .then(response => response.text())
+        .then(data => {
+          document.getElementById('footer-placeholder').innerHTML = data;
+        });
+    });
+  </script>
+
+</body>
+</html>
